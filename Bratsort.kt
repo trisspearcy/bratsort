@@ -15,15 +15,12 @@ fun main() {
 
 }
 
-//It's not my job to explain my code to you. Can't you read? 🖕😝
-
-/* But if it were my job to, I'd say the following:
- * bratsort does not return a sorted list, it uses a
+/* Bratsort does not return a sorted list, it uses a
  * greedy algorithm to find a potential longest possible
  * list of swaps where each swap still decreases the
  * unsortedness of the list.
  *
- * tldr, it returns the brattiest possible way to sort your list.
+ * ie, it returns the brattiest possible way to sort your list.
  */
 fun bratsort(list: List<Int>): List<List<Int>> {
     val returnList = mutableListOf<List<Int>>()
@@ -39,7 +36,7 @@ fun bratsort(list: List<Int>): List<List<Int>> {
 
     while (baseUnsort != sortedListUnsort) {
         /* How does a computer scientist keep
-        * track of their weed stashes?
+        * track of their weed stash?
         *
         * Easily, they use a hash map!
         */
